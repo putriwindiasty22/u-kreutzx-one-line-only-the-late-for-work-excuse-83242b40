@@ -9,7 +9,7 @@ import os
 import sys
 
 ENTRY = (
-    "A goose stole my badge at the gate and security spent twenty minutes "
+    "A goose snatched my badge at the gate and security spent twenty minutes "
     "deciding if I actually work here."
 )
 
